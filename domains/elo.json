@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "github": "elowenmarsh"
+  },
+  "records": [
+    {
+      "type": "CNAME",
+      "host": "@",
+      "content": "elowenmarsh.github.io"
+    }
+  ]
+}
